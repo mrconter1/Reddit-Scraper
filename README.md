@@ -2,12 +2,16 @@
 
 This Python script retrieves Reddit submissions from a specified subreddit within a given date range using the Pushshift API. It's designed to collect links to posts, working around Reddit's time window restrictions by using a sliding time window approach.
 
+## Status
+
+Written in 2018. The public Pushshift API this script calls was shut down for general use in 2023, so it will not return posts today without another data source.
+
 ## Features
 
 - Fetches submissions from a specified subreddit
 - Allows date range specification for data collection
 - Uses a sliding time window to bypass API restrictions
-- Saves results to a CSV file
+- Appends the links to `posts.csv`, one per line
 
 ## Requirements
 
@@ -17,14 +21,13 @@ This Python script retrieves Reddit submissions from a specified subreddit withi
 ## Usage
 
 1. Ensure you have Python 3.x installed on your system.
-2. Save the script to a file, e.g., `reddit_scraper.py`.
-3. Run the script using Python:
+2. Run the script:
 
    ```
-   python reddit_scraper.py
+   python generalScraper.py
    ```
 
-4. The script will start collecting post links and save them to a file named `posts.csv` in the same directory.
+3. The script will start collecting post links and save them to a file named `posts.csv` in the same directory.
 
 ## Configuration
 
